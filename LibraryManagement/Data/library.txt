@@ -1,0 +1,19 @@
+BOOK|Atomic Habits|James Clear|1001|False|15
+BOOK|The Alchemist|Paulo Coelho|1002|True|20
+BOOK|Clean Code|Robert C. Martin|1003|False|12
+BOOK|Rich Dad Poor Dad|Robert Kiyosaki|1004|True|18
+BOOK|Think and Grow Rich|Napoleon Hill|1005|False|9
+PRINTEDBOOK|Harry Potter|J.K. Rowling|2001|A-12|False|25
+PRINTEDBOOK|The Hobbit|J.R.R. Tolkien|2002|B-10|True|19
+PRINTEDBOOK|The Lord of the Rings|J.R.R. Tolkien|2003|C-05|False|21
+PRINTEDBOOK|The Great Gatsby|F. Scott Fitzgerald|2004|A-15|False|10
+PRINTEDBOOK|To Kill a Mockingbird|Harper Lee|2005|B-02|True|17
+PRINTEDBOOK|1984|George Orwell|2006|C-08|False|14
+EBOOK|C# in Depth|Jon Skeet|3001|18.5|False|30
+EBOOK|Head First Java|Kathy Sierra|3002|15.8|True|28
+EBOOK|Python Crash Course|Eric Matthes|3003|20.4|False|22
+EBOOK|Learning SQL|Alan Beaulieu|3004|12.7|False|16
+EBOOK|JavaScript The Good Parts|Douglas Crockford|3005|10.9|True|24
+EBOOK|Data Structures in C#|Mark Allen Weiss|3007|17.6|False|14
+EBOOK|Design Patterns|GoF|3008|30.1|True|35
+EBOOK|Algorithms Unlocked|Thomas Cormen|3009|16.2|False|11
