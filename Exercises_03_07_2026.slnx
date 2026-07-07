@@ -1,3 +1,12 @@
 <Solution>
-  <Project Path="LibraryManagement/LibraryManagement.csproj" Id="5eb91724-aa4d-41c6-ac67-2b63519a9c48" />
+  <Project Path="02_BankLedger/02_BankLedger.csproj" Id="676f2b70-8970-4a15-9874-b842918120a1" />
+  <Project Path="03_Employee_Payroll_Manager/03_Employee_Payroll_Manager.csproj" Id="4163494f-27eb-4e6b-8815-80b176bd4f90" />
+  <Project Path="04_Inventory_Order_Processing/04_Inventory_Order_Processing.csproj" Id="6dde5775-bf29-41d2-b904-1228c17ba87b" />
+  <Project Path="05_Student_Result_Processing_System/05_Student_Result_Processing_System.csproj" Id="31fa23bd-bb29-4148-870f-8625fc021a57" />
+  <Project Path="06_Log_File_Analyzer_Alert_System/06_Log_File_Analyzer_Alert_System.csproj" Id="c469f048-b7be-4c61-8477-9684a711458f" />
+  <Project Path="07_Ticket_Tracker/07_Ticket_Tracker.csproj" Id="e1a6b63e-04bd-4190-b0f2-c55526510397" />
+  <Project Path="08_Contact_Book/08_Contact_Book.csproj" Id="f69a6449-5c9c-47bd-9159-992472070eca" />
+  <Project Path="09_Movie_Ticket_Booking_System/09_Movie_Ticket_Booking_System.csproj" Id="f7960361-dc9a-42ef-a867-68db4b05753a" />
+  <Project Path="10_Chat_Message_Archiver_And_Analyzer/10_Chat_Message_Archiver_And_Analyzer.csproj" Id="a10a2ac4-8353-4f03-b479-d68acf429b33" />
+  <Project Path="LibraryManagement/01_LibraryManagement.csproj" Id="5eb91724-aa4d-41c6-ac67-2b63519a9c48" />
 </Solution>
